@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobFinder - Find Your Dream Job</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>💼 JobFinder</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Find Your Dream Job Today!</h1>
+    <p>Discover thousands of job opportunities.</p>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+        placeholder="Search jobs...">
+        <button onclick="searchJobs()">Search</button>
+    </div>
+</section>
+
+<section id="jobs">
+    <h2>Latest Job Opportunities</h2>
+
+    <div class="job-container" id="jobContainer">
+
+        <div class="job-card">
+            <h3>Web Developer</h3>
+            <p>Company: Google</p>
+            <p>Location: Hyderabad</p>
+            <p>Salary: ₹25,000/month</p>
+            <button onclick="applyJob('Web Developer')">Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>Software Engineer</h3>
+            <p>Company: Infosys</p>
+            <p>Location: Bangalore</p>
+            <p>Salary: ₹30,000/month</p>
+            <button onclick="applyJob('Software Engineer')">Apply Now</button>
+        </div>
+
+        <div class="job-card">
+            <h3>Data Analyst</h3>
+            <p>Company: TCS</p>
+            <p>Location: Chennai</p>
+            <p>Salary: ₹28,000/month</p>
+            <button onclick="applyJob('Data Analyst')">Apply Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About JobFinder</h2>
+    <p>JobFinder helps students and job seekers
+    discover job opportunities easily.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: jobfinder@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 JobFinder | Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
